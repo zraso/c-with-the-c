@@ -1,0 +1,9 @@
+{
+  "name": "solar-system-tickets",
+  "version": "1.0.0",
+  "description": "Solar system landing page for event tickets",
+  "scripts": {
+    "start": "npx http-server -p 8080"
+  }
+}
+
